@@ -18,11 +18,13 @@ If there is no cycle, the program should return null without modifying the linke
 7. Stop the program.  
 
 ## Program:
+```
 /*
 Program to to count the number of digits in an integer
 Developed by: TAMIZHSELVAN B
 RegisterNumber:  212223230225
 */
+```
 ```java
 
 class Node {
