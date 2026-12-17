@@ -18,10 +18,11 @@ where the iteration stops before a duplicate element occurs. The task is to retu
 
 ## Program:
 ```
-Developed by
-
-Developed by: SWETHA M
-Register Number: 212223040223
+/*
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
+*/
 ```
 ```java
 
