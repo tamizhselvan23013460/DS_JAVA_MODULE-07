@@ -15,9 +15,9 @@ Display the rotated linked list.
 ## Program:
 ```
 /*
-Program to  Right Rotation LinkedList
-Developed by: SWETHA M
-Register Number: 212223040223
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 ```
 ```
