@@ -17,9 +17,9 @@ To design and implement a class `NestedIterator` that flattens a nested list of 
 ## Program:
 ```java
 /*
-Program to perform Flattening of a Nested List Using an Iterator
-Developed by: SWETHA M
-Register Number: 212223040223
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 import java.util.*;
 
